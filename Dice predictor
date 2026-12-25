@@ -1,4 +1,4 @@
-local API_KEY = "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"
+
 
 local Players = game:GetService("Players")
 local RunService = game:GetService("RunService")
